@@ -31,7 +31,7 @@ I build web applications, financial systems, and AI tools from start to finish.
 | Credential | Issuer / Organization | Recognition |
 | :--- | :--- | :--- |
 | **Visayas Startup Awards 2025** | Western Visayas Startup Consortium | **1st Place** (Tourism & Creative Tech) & **2nd Runner-Up Overall** |
-| **DICT PSC 8 Regional Pitch** | Department of Information & Communications Tech | **1st Place** Best Startup Pitch (Region VI) |
+| **DICT PSC 8 Regional Pitch** | Department of Information & Communications Tech | **Best Startup Pitch** (Region VI) & **2nd Place Overall** |
 | **GrowthCon PH 2025** | GrowthCon Philippines | **Top 5 Finalist** Live Pitching Competition |
 | **Anthropic Certified** | Anthropic Educational Academy | *Introduction to Agent Skills* & *Claude Code in Action* |
 | **Google UX Certified** | Google / Coursera | *Foundations of UX* & *Empathize, Define, Ideate* |
