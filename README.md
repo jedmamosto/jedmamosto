@@ -1,50 +1,65 @@
-# 👋 Hi, I'm Jed Mamosto
+# Hi, I am Jed Mamosto 👋
 
-### **Full-Stack Product Engineer | 0-to-1 Builder**
-📍 **Iloilo City, Philippines (UTC+8)** · *Open for Remote Roles & Contract 0-to-1 MVP Builds (US / EU / AUS Timezone Overlap)*
+<p align="left">
+  <a href="https://jedmamosto.com"><img src="https://img.shields.io/badge/Portfolio-jedmamosto.com-974727?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/jed-matthew-mamosto-099b29257/"><img src="https://img.shields.io/badge/LinkedIn-Jed_Mamosto-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:jedmamosto@gmail.com"><img src="https://img.shields.io/badge/Email-jedmamosto@gmail.com-181B19?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Status-Open_for_Roles-2EA44F?style=for-the-badge" alt="Status" />
+  <img src="https://img.shields.io/badge/Location-Philippines_(UTC+8)-555555?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+</p>
 
----
-
-### 💡 About Me
-I am a Full-Stack Product Engineer with 3+ years of commercial experience translating complex business requirements, user feedback, and domain logic directly into production-ready software solutions.
-
-- 🚀 **Co-Founder & CTO at PackUp** — Architecting sustainable B2B group-buying aggregator platforms for Philippine MSMEs.
-- ⚡ **Co-Founder & Lead Product Engineer at Oz Tech** — Delivering high-velocity 0-to-1 web applications, custom tools, and client MVPs.
-- 🏦 **Lead Web Engineer at CPU Retirement Office Web and Mobile App System** — Architected and deployed an enterprise Web Admin Portal & Mobile App for institutional loan engine management.
-- 🤖 **AI-Native Engineering** — Accelerating 0-to-1 execution speed by 5x using modern AI developer toolchains (Claude Code, Cursor, Antigravity, Agentic workflows).
+I am a **Full-Stack Product Engineer** and **0-to-1 Builder**.
+I build web applications, financial systems, and AI tools from start to finish.
 
 ---
 
-### 🏆 Recognitions & Verified Credentials
-- 🥇 **1st Place (Tourism & Creative Tech) & 2nd Runner-Up Overall** — Visayas Startup Awards 2025
-- 🏆 **Best Startup Pitch (Region VI) & 2nd Place Overall** — DICT Philippine Startup Challenge 8
-- 🚀 **Top 5 Finalist** — GrowthCon PH 2025 Startup Pitch Competition
-- 🎓 **Anthropic AI Certified** — *Introduction to Agent Skills* & *Claude Code in Action*
-- 🎨 **Google / Coursera UX Design Professional Certificates** — *Foundations of UX Design* & *Empathize, Define, & Ideate*
-- 🎙️ **Keynote Resource Speaker** — DOST Antique & DICT Regional Tech Innovation Summits
+### 🚀 Shipped Systems & Track Record
+
+| System | Role & Focus | Verified Metrics & Impact | Tech Stack |
+| :--- | :--- | :--- | :--- |
+| **[Startrpack](https://startrpack-landing.vercel.app/)** | Founding Product Engineer | **1st Place Winner** (Visayas Startup Awards 2025). \$150k commercial value unlocked. 11-point FDA compliance check. | Next.js 16, Astro 5, Supabase, Gemini API |
+| **[CPU Loan System](https://jedmamosto.com/work/cpu-retirement-loan-system)** | Lead Full-Stack Architect | **100% paperless records**. CPA-validated amortization engine with 0 accounting errors. | Next.js 16, TypeScript, MongoDB, Prisma |
+| **[Paynoy](https://paynoy.ph/)** | Founding Product Engineer | **Sub-150ms checkout**. Single-screen Cash and GCash POS. 43 automated tests passed. | Next.js 15, Zustand, Supabase, Vitest |
+| **[Nomad Escape Funnel](https://roi.betterteamsbuild.com/)** | Lead Full-Stack Developer | **~200 enterprise leads** captured at Web Summit Lisbon. Built and shipped in 72 hours. | Next.js, React, GHL API, Tailwind CSS |
+| **[Open Agent Engine](https://github.com/jedmamosto/open-agent-engine)** | Creator & Maintainer | **Open-source multi-agent framework**. Supports 6 coding tools. 136 automated tests passed. | TypeScript, Git Worktrees, Vitest |
+| **[WizPay](https://github.com/jedmamosto/wizpay)** | Creator & Maintainer | **Open-source payment SDK**. Modular checkout forms with Zod schema validation. | TypeScript, React, Tailwind CSS, Zod |
 
 ---
 
-### 🛠️ Technical Stack & Ecosystem
+### 🏆 Verified Awards & Credentials
 
-| Category | Technologies |
-| :--- | :--- |
-| **Frontends & UI** | Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS v4, Astro |
-| **Backend & Databases** | Node.js, Supabase (PostgreSQL), SQL Schema Design, REST & Cloud APIs |
-| **Payments & Integrations** | PayMongo API, GoHighLevel (GHL API), Resend, Vercel, Git Workflows |
-| **AI Tooling** | Claude Code, Antigravity, Cursor AI, Agentic Skills & Automation |
-| **Design & UX** | Product Architecture, User Research, Wireframing, Rapid MVP Prototyping |
-
----
-
-### ⚡ Key Projects & Engineering Highlights
-- **PackUp B2B Platform**: Built scalable multi-tenant group-buying aggregator frontend and API infrastructure.
-- **CPU Retirement Office Web and Mobile App System**: Built secure loan management system handling financial processing, amortizations, and admin controls.
-- **Oz Tech Client Systems**: Shipped 0-to-1 MVPs, payment integrations, and high-converting marketing engines.
+| Credential | Issuer / Organization | Recognition |
+| :--- | :--- | :--- |
+| **Visayas Startup Awards 2025** | Western Visayas Startup Consortium | **1st Place** (Tourism & Creative Tech) & **2nd Runner-Up Overall** |
+| **DICT PSC 8 Regional Pitch** | Department of Information & Communications Tech | **1st Place** Best Startup Pitch (Region VI) |
+| **GrowthCon PH 2025** | GrowthCon Philippines | **Top 5 Finalist** Live Pitching Competition |
+| **Anthropic Certified** | Anthropic Educational Academy | *Introduction to Agent Skills* & *Claude Code in Action* |
+| **Google UX Certified** | Google / Coursera | *Foundations of UX* & *Empathize, Define, Ideate* |
+| **BS Software Engineering** | Central Philippine University | Senior Coursework (Full-Stack & Distributed Systems) |
 
 ---
 
-### 📫 Let's Connect & Build
-- 💼 **Open For**: Contract 0-to-1 MVP Builds, Part-Time Engineering Bandwidth, Remote Full-Stack Roles.
-- 👔 **LinkedIn**: [linkedin.com/in/jed-matthew-mamosto-099b29257](https://www.linkedin.com/in/jed-matthew-mamosto-099b29257/)
-- 🐙 **GitHub**: [github.com/jedmamosto](https://github.com/jedmamosto)
+### 🛠️ Tech Stack & Tools
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Astro_5-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS_v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+  <img src="https://img.shields.io/badge/Claude_Code-D97706?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=google&logoColor=white" alt="Gemini API" />
+</p>
+
+---
+
+### 💼 Availability & Contact
+
+- **Full-Time Remote**: 40 hours per week for product engineering teams.
+- **Async Collaboration**: Daily overlap for US, EU, and Australian timezones.
+- **Direct Contact**: Reach me at [jedmamosto@gmail.com](mailto:jedmamosto@gmail.com) or explore [jedmamosto.com](https://jedmamosto.com).
