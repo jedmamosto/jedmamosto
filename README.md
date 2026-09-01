@@ -21,8 +21,8 @@ I build web applications, financial systems, and AI tools from start to finish.
 | **[CPU Loan System](https://jedmamosto.com/work/cpu-retirement-loan-system)** | Lead Full-Stack Architect | **100% paperless records**. CPA-validated amortization engine with 0 accounting errors. | Next.js 16, TypeScript, MongoDB, Prisma |
 | **[Paynoy](https://paynoy.ph/)** | Founding Product Engineer | **Sub-150ms checkout**. Single-screen Cash and GCash POS. 43 automated tests passed. | Next.js 15, Zustand, Supabase, Vitest |
 | **[Nomad Escape Funnel](https://roi.betterteamsbuild.com/)** | Lead Full-Stack Developer | **~200 enterprise leads** captured at Web Summit Lisbon. Built and shipped in 72 hours. | Next.js, React, GHL API, Tailwind CSS |
-| **[Open Agent Engine](https://github.com/jedmamosto/open-agent-engine)** | Creator & Maintainer | **Open-source multi-agent framework**. Supports 6 coding tools. 136 automated tests passed. | TypeScript, Git Worktrees, Vitest |
-| **[WizPay](https://github.com/jedmamosto/wizpay)** | Creator & Maintainer | **Open-source payment SDK**. Modular checkout forms with Zod schema validation. | TypeScript, React, Tailwind CSS, Zod |
+| **[Showcase Toolkit](https://github.com/jedmamosto/showcase)** | Creator & Maintainer | **Open-source portfolio & career toolkit**. 19 automated tests passed. 4 style presets. | TypeScript, OKLCH Tokens, Node.js |
+| **[WizPay](https://pay.unwiz.ai/)** | Creator & Maintainer | **Developer checkout SDK**. Modular payment form generator with Zod validation. | TypeScript, React, Tailwind CSS, Zod |
 
 ---
 
