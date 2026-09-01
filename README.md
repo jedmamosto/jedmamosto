@@ -1,7 +1,7 @@
 # Hi, I am Jed Mamosto 👋
 
 <p align="left">
-  <a href="https://jedmamosto.com"><img src="https://img.shields.io/badge/Portfolio-jedmamosto.com-974727?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://jedmamosto-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-jedmamosto--portfolio.vercel.app-974727?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/jed-matthew-mamosto-099b29257/"><img src="https://img.shields.io/badge/LinkedIn-Jed_Mamosto-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:jedmamosto@gmail.com"><img src="https://img.shields.io/badge/Email-jedmamosto@gmail.com-181B19?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Status-Open_for_Roles-2EA44F?style=for-the-badge" alt="Status" />
@@ -18,7 +18,7 @@ I build web applications, financial systems, and AI tools from start to finish.
 | System | Role & Focus | Verified Metrics & Impact | Tech Stack |
 | :--- | :--- | :--- | :--- |
 | **[Startrpack](https://startrpack-landing.vercel.app/)** | Founding Product Engineer | **1st Place Winner** (Visayas Startup Awards 2025). \$150k commercial value unlocked. 11-point FDA compliance check. | Next.js 16, Astro 5, Supabase, Gemini API |
-| **[CPU Loan System](https://jedmamosto.com/work/cpu-retirement-loan-system)** | Lead Full-Stack Architect | **100% paperless records**. CPA-validated amortization engine with 0 accounting errors. | Next.js 16, TypeScript, MongoDB, Prisma |
+| **[CPU Loan System](https://jedmamosto-portfolio.vercel.app/work/cpu-retirement-loan-system)** | Lead Full-Stack Architect | **100% paperless records**. CPA-validated amortization engine with 0 accounting errors. | Next.js 16, TypeScript, MongoDB, Prisma |
 | **[Paynoy](https://paynoy.ph/)** | Founding Product Engineer | **Sub-150ms checkout**. Single-screen Cash and GCash POS. 43 automated tests passed. | Next.js 15, Zustand, Supabase, Vitest |
 | **[Nomad Escape Funnel](https://roi.betterteamsbuild.com/)** | Lead Full-Stack Developer | **~200 enterprise leads** captured at Web Summit Lisbon. Built and shipped in 72 hours. | Next.js, React, GHL API, Tailwind CSS |
 | **[Showcase Toolkit](https://github.com/jedmamosto/showcase)** | Creator & Maintainer | **Open-source portfolio & career toolkit**. 19 automated tests passed. 4 style presets. | TypeScript, OKLCH Tokens, Node.js |
@@ -62,4 +62,4 @@ I build web applications, financial systems, and AI tools from start to finish.
 
 - **Full-Time Remote**: 40 hours per week for product engineering teams.
 - **Async Collaboration**: Daily overlap for US, EU, and Australian timezones.
-- **Direct Contact**: Reach me at [jedmamosto@gmail.com](mailto:jedmamosto@gmail.com) or explore [jedmamosto.com](https://jedmamosto.com).
+- **Direct Contact**: Reach me at [jedmamosto@gmail.com](mailto:jedmamosto@gmail.com) or explore [jedmamosto-portfolio.vercel.app](https://jedmamosto-portfolio.vercel.app).
