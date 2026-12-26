@@ -4,12 +4,13 @@
   <a href="https://jedmamosto.me"><img src="https://img.shields.io/badge/Portfolio-jedmamosto.me-974727?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/jed-matthew-mamosto-099b29257/"><img src="https://img.shields.io/badge/LinkedIn-Jed_Mamosto-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:jedmamosto@gmail.com"><img src="https://img.shields.io/badge/Email-jedmamosto@gmail.com-181B19?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Status-Open_for_Roles-2EA44F?style=for-the-badge" alt="Status" />
   <img src="https://img.shields.io/badge/Location-Philippines_(UTC+8)-555555?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
 </p>
 
 I am a **Full-Stack Product Engineer** and **0-to-1 Builder**.
 I build web applications, financial systems, and AI tools from start to finish.
+
+I currently work as a **Software Engineer at Parallel Distribution** (since November 2026).
 
 ---
 
@@ -19,7 +20,7 @@ I build web applications, financial systems, and AI tools from start to finish.
 | :--- | :--- | :--- | :--- |
 | **[Startrpack](https://startrpack-landing.vercel.app/)** | Founding Product Engineer | **1st Place Winner** (Visayas Startup Awards 2025). \$150k commercial value unlocked. 11-point FDA compliance check. | Next.js 16, Astro 5, Supabase, Gemini API |
 | **[CPU Loan System](https://jedmamosto.me/work/cpu-retirement-loan-system)** | Lead Full-Stack Architect | **100% paperless records**. CPA-validated amortization engine with 0 accounting errors. | Next.js 16, TypeScript, MongoDB, Prisma |
-| **[Paynoy](https://paynoy.ph/)** | Founding Product Engineer | **Sub-150ms checkout**. Single-screen Cash and GCash POS. 43 automated tests passed. | Next.js 15, Zustand, Supabase, Vitest |
+| **[Paynoy](https://paynoy.ph/)** | Technical Advisor (Part-Time) | **In development**. Sales and stock app for sari-sari stores, led by QUALCOM Computer Center. I advise on system design and setup. | Supabase, System Architecture |
 | **[Nomad Escape Funnel](https://roi.betterteamsbuild.com/)** | Lead Full-Stack Developer | **~200 enterprise leads** captured at Web Summit Lisbon. Built and shipped in 72 hours. | Next.js, React, GHL API, Tailwind CSS |
 | **[Showcase Toolkit](https://github.com/jedmamosto/showcase)** | Creator & Maintainer | **Open-source portfolio & career toolkit**. 19 automated tests passed. 4 style presets. | TypeScript, OKLCH Tokens, Node.js |
 | **[WizPay](https://pay.unwiz.ai/)** | Creator & Maintainer | **Developer checkout SDK**. Modular payment form generator with Zod validation. | TypeScript, React, Tailwind CSS, Zod |
@@ -58,8 +59,6 @@ I build web applications, financial systems, and AI tools from start to finish.
 
 ---
 
-### 💼 Availability & Contact
+### 💼 Contact
 
-- **Full-Time Remote**: 40 hours per week for product engineering teams.
-- **Async Collaboration**: Daily overlap for US, EU, and Australian timezones.
 - **Direct Contact**: Reach me at [jedmamosto@gmail.com](mailto:jedmamosto@gmail.com) or explore [jedmamosto.me](https://jedmamosto.me).
