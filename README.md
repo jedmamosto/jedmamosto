@@ -18,8 +18,8 @@ I currently work as a **Software Engineer at Parallel Distribution** (since Nove
 
 | System | Role & Focus | Verified Metrics & Impact | Tech Stack |
 | :--- | :--- | :--- | :--- |
-| **[Startrpack](https://startrpack-landing.vercel.app/)** | Founding Product Engineer | **1st Place Winner** (Visayas Startup Awards 2025). \$150k commercial value unlocked. 11-point FDA compliance check. | Next.js 16, Astro 5, Supabase, Gemini API |
-| **[CPU Loan System](https://jedmamosto.me/work/cpu-retirement-loan-system)** | Lead Full-Stack Architect | **100% paperless records**. CPA-validated amortization engine with 0 accounting errors. | Next.js 16, TypeScript, MongoDB, Prisma |
+| **[Startrpack](https://startrpack-landing.vercel.app/)** | Technical Co-Builder (Now Advisory) | **1st Place Winner** (Visayas Startup Awards 2025). About \$150k preliminary pipeline. 11-point FDA compliance check. | Next.js 16, Astro 5, Supabase, Gemini API |
+| **[CPU Loan System](https://jedmamosto.me/work/cpu-retirement-loan-system)** | Lead Full-Stack Web Engineer (Production Maintenance) | **Replaced 15+ years of paper ledgers and spreadsheets**. Loan and interest rules modeled with the office head, a CPA. | Next.js 16, TypeScript, MongoDB, Prisma |
 | **[Paynoy](https://paynoy.ph/)** | Technical Advisor (Part-Time) | **In development**. Sales and stock app for sari-sari stores, led by QUALCOM Computer Center. I advise on system design and setup. | Supabase, System Architecture |
 | **[Nomad Escape Funnel](https://roi.betterteamsbuild.com/)** | Lead Full-Stack Developer | **~200 enterprise leads** captured at Web Summit Lisbon. Built and shipped in 72 hours. | Next.js, React, GHL API, Tailwind CSS |
 | **[Showcase Toolkit](https://github.com/jedmamosto/showcase)** | Creator & Maintainer | **Open-source portfolio & career toolkit**. 19 automated tests passed. 4 style presets. | TypeScript, OKLCH Tokens, Node.js |
